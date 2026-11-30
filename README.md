@@ -24,7 +24,7 @@ I apply data analytics, statistical techniques, and business intelligence tools 
 |---|---|---|---|
 | [🏭 Manufacturing Equipment Downtime Analysis](https://github.com/veronicangatia/manufacturing-equipment-downtime-analysis) | Analyses manufacturing equipment downtime using telemetry data. | Equipment downtime analysis and operational performance visualisation. | Tableau |
 | [📈 Stock Market Performance & Investment Trends Analysis](https://github.com/veronicangatia/Stock-Market-Performance-Investment-Trends-Analysis) | Analyses historical stock market performance across Apple, Microsoft, Amazon, NVIDIA, and Alphabet. | Investment returns, stock performance, trading activity, and market volatility analysis. | Python, Pandas, NumPy, Matplotlib, Seaborn, SQL Server, Power BI |
-| [🌍 African Financial Development Indicators – World Bank](https://github.com/veronicangatia/African-Financial-Development-Indicators-from-the-World-Ban) | Analyses economic growth, population trends, and domestic credit across 54 African countries using World Bank data (1960–2025). | Data cleaning, data quality assessment, SQL-based exploratory analysis, and economic indicator relationships. | Python, Pandas, SQL Server |
+| [🌍 African Financial Development Indicators – World Bank](https://github.com/veronicangatia/African-Financial-Development-Indicators-from-the-World-Bank) | Analyses economic growth, population trends, and domestic credit across 54 African countries using World Bank data (1960–2025). | Data cleaning, data quality assessment, SQL-based exploratory analysis, and economic indicator relationships. | Python, Pandas, SQL Server |
 ---
 
 ## 🛠️ Technical Skills
